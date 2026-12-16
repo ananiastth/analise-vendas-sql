@@ -1,0 +1,11 @@
+﻿produto_id,nome_produto,categoria,marca,preco_lista,estoque
+101,Notebook 14 pol.,Informática,TechNova,3299.9,12
+102,Mouse sem fio,Acessórios,ClickPro,89.9,80
+103,Teclado mecânico,Acessórios,ClickPro,249.9,35
+104,Monitor 24 pol.,Informática,VisionTech,899.9,22
+105,Headset USB,Áudio,SoundPeak,179.9,44
+106,Webcam HD,Acessórios,VisionTech,219.9,27
+107,SSD 1 TB,Armazenamento,DataCore,429.9,30
+108,Cadeira ergonômica,Móveis,Conforto+,1199.9,10
+109,Hub USB-C,Acessórios,Connecta,139.9,50
+110,Caixa de som,Áudio,SoundPeak,299.9,18

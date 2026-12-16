@@ -1,0 +1,19 @@
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+
+# Configurações locais do VS Code
+.vscode/
+
+# Ambientes Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Arquivos temporários do sistema
+desktop.ini

@@ -1,0 +1,25 @@
+PROJETO: Análise de Vendas com SQL
+
+Desenvolvi um projeto de portfólio utilizando SQL e SQLite para analisar dados fictícios de uma loja de tecnologia e responder perguntas de negócio relacionadas a vendas, clientes, produtos, desempenho regional e cancelamentos.
+
+O que foi desenvolvido:
+• Modelagem de banco de dados relacional com clientes, produtos, pedidos e itens de pedido
+• Criação de tabelas, chaves primárias e estrangeiras e uma view consolidada
+• Consultas com JOIN, GROUP BY, funções de agregação e CASE WHEN
+• Análise de faturamento mensal, ticket médio e produtos/categorias com melhor desempenho
+• Análise de clientes, vendas por estado e taxa de cancelamento
+• Consultas com CTEs e funções de janela (LAG e DENSE_RANK)
+
+Principais resultados do dataset fictício:
+• Faturamento de pedidos concluídos: R$ 164.421,87
+• Pedidos concluídos: 137
+• Ticket médio: R$ 1.200,16
+• Categoria com maior faturamento: Informática
+• Produto com maior faturamento: Notebook 14 pol.
+• Taxa de cancelamento: 23.89%
+
+Tecnologias: SQL, SQLite, modelagem relacional e análise de dados.
+
+Observação: todos os dados são fictícios e foram criados exclusivamente para fins educacionais.
+
+#SQL #AnaliseDeDados #DataAnalytics #SQLite #Portfólio
